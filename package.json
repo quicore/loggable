@@ -4,7 +4,7 @@
   "description": "A comprehensive, class-based logging library for creating standardized activity logs in JavaScript.",
   "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test test/",
     "build": "babel src -d dist"
   },
   "keywords": [
@@ -15,16 +15,20 @@
     "json",
     "class",
     "utility",
-    "structured-logging"
+    "structured-logging",
+    "opentelemetry",
+    "observability",
+    "audit",
+    "compliance"
   ],
   "author": "quicore",
   "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "devDependencies": {
     "@babel/cli": "^7.21.0",
     "@babel/core": "^7.21.4",
     "@babel/preset-env": "^7.21.4"
-  },
-  "engines": {
-    "node": ">=18.0.0"
   }
 }
